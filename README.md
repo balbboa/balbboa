@@ -20,11 +20,7 @@ I take ownership of production systems: large Laravel/Vue codebases at an intern
 | Project | What | Stack |
 |---|---|---|
 | [**Gridelo**](https://cine.gridelo.app) (live) | Multiplayer movie-trivia grid game: server-validated moves, optimistic concurrency, daily puzzle | Next.js · Prisma · Postgres · Vercel |
-| [**Event Ticket Scanner**](https://github.com/balbboa/event-ticket-scanner) | Events, ticket tiers and a real-time door scanner | Laravel 13 · Filament 4 · Livewire 3 |
-| [**Agent Swarm**](https://github.com/balbboa/Agent-Swarm) | Multi-agent API that routes questions to RAG, support, search and human-handoff agents, with input/output guardrails | Python · FastAPI · RAG |
-| [**OQJF**](https://github.com/balbboa/oqjf) | WhatsApp AI chatbot with Stripe subscriptions and a crisis-safety layer that runs before the LLM | Node · Fastify · Postgres · Redis · Gemini |
 | **Probatum** (private) | AI compliance auditor (SOC 2, ISO 27001, EU AI Act) with cryptographic evidence, local-first | Python · FastAPI · pgvector · Ollama · Tauri |
-| **CRA firmware pipeline** (private) | Firmware extraction → SBOM → CVE triage → VEX reports | Python · unblob · CycloneDX |
 
 ### Stack
 `PHP` `Laravel` `Filament` `Livewire` `Vue` · `Python` `FastAPI` · `TypeScript` `Node` `Next.js` `React` · `MySQL` `PostgreSQL` `Redis` `Prisma` · `Docker` `Kubernetes` `GitLab CI` `GitHub Actions` `Vercel` · `Claude Code` `LLM apps` `RAG`
