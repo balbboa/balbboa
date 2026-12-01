@@ -1,6 +1,6 @@
 # Hi, I'm Arthur 👋
 
-**Senior Software Engineer** · Laravel/PHP · Python · TypeScript · AI-assisted engineering
+**Software Engineer** · Laravel/PHP · Python · TypeScript · AI-assisted engineering
 Remote from Natal, Brazil (UTC−3) · open to remote roles and contract work
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/balbboa)
