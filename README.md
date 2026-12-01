@@ -14,7 +14,7 @@ I take ownership of production systems: large Laravel/Vue codebases at an intern
 - **Keep platforms current.** Laravel 13 / PHP 8.4 / Node LTS upgrades, API migrations, static analysis and CI gates.
 - **Ship products from zero to live.** Design, build, deploy and operate, with Stripe, e-mail, cron jobs and monitoring.
 - **Make teams faster with AI, safely.** Claude Code skills, hooks and review gates, so agent-written code is verified before merge.
-- **Security on the side.** Firmware SBOM/CVE triage for the EU Cyber Resilience Act, an AI governance auditor with a SHA-256/Merkle evidence chain, prompt-injection defenses.
+- **Security on the side.** Probatum, an AI governance auditor with a SHA-256/Merkle evidence chain and prompt-injection defenses.
 
 ### Things I've built
 | Project | What | Stack |
