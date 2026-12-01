@@ -13,7 +13,7 @@ I take ownership of production systems: large Laravel/Vue codebases at an intern
 - **Make legacy systems fast and stable.** I find the slow query, the runaway job or the wasted write, fix it and prove it with production numbers. Recent work cut a nightly import's database writes by 81–93% and removed full-table scans of up to 2.7M rows.
 - **Keep platforms current.** Laravel 13 / PHP 8.4 / Node LTS upgrades, API migrations, static analysis and CI gates.
 - **Ship products from zero to live.** Design, build, deploy and operate, with Stripe, e-mail, cron jobs and monitoring.
-- **Make teams faster with AI, safely.** Claude Code skills, hooks and review gates, so agent-written code is verified before merge.
+- **Audit and gate AI-written code.** Approved task contracts, red/green proof on the exact diff, a review where only reproduced findings count, and a commit gate that blocks anything unverified.
 - **Security on the side.** Probatum, an AI governance auditor with a SHA-256/Merkle evidence chain and prompt-injection defenses.
 
 ### Things I've built
@@ -21,6 +21,7 @@ I take ownership of production systems: large Laravel/Vue codebases at an intern
 |---|---|---|
 | [**Gridelo**](https://cine.gridelo.app) (live) | Multiplayer movie-trivia grid game: server-validated moves, optimistic concurrency, daily puzzle | Next.js · Prisma · Postgres · Vercel |
 | **Probatum** (private) | AI compliance auditor (SOC 2, ISO 27001, EU AI Act) with cryptographic evidence, local-first | Python · FastAPI · pgvector · Ollama · Tauri |
+| **devkit** (private) | Verification gates for AI coding agents: approved task contract, proof bound to the exact diff, fresh-context review, fail-closed commit gate, guard hook for risky commands | Python · Claude Code hooks/skills · Git · Playwright |
 
 ### Stack
 `PHP` `Laravel` `Filament` `Livewire` `Vue` · `Python` `FastAPI` · `TypeScript` `Node` `Next.js` `React` · `MySQL` `PostgreSQL` `Redis` `Prisma` · `Docker` `Kubernetes` `GitLab CI` `GitHub Actions` `Vercel` · `Claude Code` `LLM apps` `RAG`
